@@ -1,4 +1,12 @@
+# Local environment files and secrets
 .env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Python environments and generated files
 .venv/
 __pycache__/
 *.py[cod]
@@ -11,6 +19,28 @@ backend/.env
 frontend/.env
 frontend/node_modules/
 frontend/dist/
+
+# Local databases, exports, and database volume directories
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+*.sql.gz
+*.dump
+*.bak
+*.backup
+**/db_data/
+**/database_data/
+**/mysql_data/
+**/redis_data/
+
+# Private keys and local certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Private user uploads
 uploads/
 *.log
 *.tsbuildinfo
